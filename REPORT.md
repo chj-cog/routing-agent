@@ -2,6 +2,8 @@
 
 ## 실행 방법
 
+https://routing-agent-6gdubxb26dezjkzqcxewft.streamlit.app/
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
