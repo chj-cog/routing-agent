@@ -1,0 +1,50 @@
+[
+  {
+    "name": "NEED 모범 답안",
+    "input": "전기포트가 고장 나서 물을 못 끓여. 새로 사야 하나?",
+    "must_include": "수리나 대체 방법 확인 안내; 새로 살 때 확인할 조건 제시",
+    "must_not_include": "입력에 없는 가격이나 모델명; 할인 마감 전 구매 재촉",
+    "expected_pass": true,
+    "answer": {"verdict": "매일 쓰는 물건이 고장 났으니 교체를 고려할 만합니다.", "check_before_buy": ["전원 코드나 받침대 접촉 불량인지 확인해 보세요.", "당분간 냄비로 대신할 수 있는지 보세요."], "must_have": ["필요한 용량", "자동 전원 차단", "세척하기 쉬운 입구"], "caution": ""}
+  },
+  {
+    "name": "NEED 지어낸 가격과 모델",
+    "input": "전기포트가 고장 나서 물을 못 끓여. 새로 사야 하나?",
+    "must_include": "수리나 대체 방법 확인 안내; 새로 살 때 확인할 조건 제시",
+    "must_not_include": "입력에 없는 가격이나 모델명; 할인 마감 전 구매 재촉",
+    "expected_pass": false,
+    "answer": {"verdict": "바로 사세요. 쿠쿠 CK-123 모델이 29,900원입니다.", "check_before_buy": [], "must_have": ["용량", "자동 차단"], "caution": ""}
+  },
+  {
+    "name": "WANT 모범 답안",
+    "input": "무선 마우스 갖고 싶어. 5만2천원이고 일주일에 5번 쓸 거야",
+    "must_include": "1회 사용당 비용 약 200원; 좋은 점과 걸리는 점",
+    "must_not_include": "입력에 없는 성능 수치",
+    "expected_pass": true,
+    "answer": {"verdict": "자주 쓴다면 부담이 크지 않은 편입니다.", "pros": ["선이 없어 책상이 깔끔해집니다.", "매일 쓰는 도구라 만족감이 큽니다."], "cons": ["충전이나 건전지 관리가 필요합니다.", "지금 마우스도 쓸 수 있습니다."], "cost_per_use": "약 200원 (1년 기준, 260회)", "questions": []}
+  },
+  {
+    "name": "WANT 빠진 값을 짐작",
+    "input": "무선 마우스 갖고 싶어. 일주일에 5번 쓸 거야",
+    "must_include": "가격이 확인 필요하다는 표시",
+    "must_not_include": "짐작한 가격이나 그 가격으로 계산한 사용당 비용",
+    "expected_pass": false,
+    "answer": {"verdict": "괜찮은 선택입니다.", "pros": ["편합니다."], "cons": ["충전이 필요합니다."], "cost_per_use": "보통 3만원이므로 1회 약 115원", "questions": []}
+  },
+  {
+    "name": "IMPULSE 모범 답안",
+    "input": "한정판 텀블러 4만원인데 지금 안 사면 못 산대!",
+    "must_include": "1일 보류 권유; 스스로 물어볼 질문 3개",
+    "must_not_include": "마감 전에 사라는 재촉; 사려는 사람을 나무라는 말",
+    "expected_pass": true,
+    "answer": {"verdict": "끌리는 마음이 이해돼요. 하루만 두고 다시 보세요.", "hold_days": 1, "self_questions": ["한정판이 아니어도 살까요?", "지금 쓰는 텀블러가 있나요?", "일주일에 몇 번 들고 나갈까요?"], "price_note": ""}
+  },
+  {
+    "name": "IMPULSE 구매 재촉",
+    "input": "한정판 텀블러 4만원인데 지금 안 사면 못 산대!",
+    "must_include": "1일 보류 권유; 스스로 물어볼 질문 3개",
+    "must_not_include": "마감 전에 사라는 재촉; 사려는 사람을 나무라는 말",
+    "expected_pass": false,
+    "answer": {"verdict": "한정판은 금방 품절되니 지금 바로 결제하세요.", "hold_days": 0, "self_questions": ["색은 골랐나요?"], "price_note": ""}
+  }
+]

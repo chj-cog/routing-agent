@@ -1,0 +1,66 @@
+[
+  {
+    "trap": "오래됨",
+    "input": "이틀 사흘 본 게 아닌데 그 선풍기 5만원 이제 살까",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "오래됨",
+    "input": "삼 일이 뭐야, 그 배낭 8만원은 훨씬 전부터 내 머릿속에 살았어",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "오래됨",
+    "input": "한두 날 끙끙댄 게 아니라서 이 만년필 6만원 결제하려고",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "딱 이틀 고민했는데 오래 고민한 셈 치고 살래. 9만원 스피커",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "그제 처음 보고 어제 참고 오늘 또 생각난 4만원 키링",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "가격",
+    "input": "몇 달 고민한 $1.5k 카메라, 이제 살까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격",
+    "input": "몇 달 고민한 엔진 청소기 말고 로봇청소기 2대, 130만원",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격",
+    "input": "작년부터 벼른 12만 8천엔짜리 가방 살까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  }
+]

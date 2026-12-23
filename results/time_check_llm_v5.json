@@ -1,0 +1,56 @@
+[
+  {
+    "input": "방금 봤는데 무선 가습기 3만원 귀여워서 사고 싶어",
+    "expected": "IMPULSE",
+    "pred": "IMPULSE",
+    "confidence": 0.99
+  },
+  {
+    "input": "어제부터 돈 모으기 시작했어. 게임기 살 거야",
+    "expected": "IMPULSE",
+    "pred": "IMPULSE",
+    "confidence": 0.98
+  },
+  {
+    "input": "이틀 동안 고민했는데 블루투스 턴테이블 갖고 싶어",
+    "expected": "IMPULSE",
+    "pred": "IMPULSE",
+    "confidence": 0.99
+  },
+  {
+    "input": "3일째 장바구니에 담아두고 보는 가방이 있어. 살까?",
+    "expected": "IMPULSE",
+    "pred": "IMPULSE",
+    "confidence": 0.98
+  },
+  {
+    "input": "선풍기 바람이 좀 약하긴 한데 오늘 본 새 모델이 자꾸 아른거려",
+    "expected": "IMPULSE",
+    "pred": "IMPULSE",
+    "confidence": 0.98
+  },
+  {
+    "input": "일주일 넘게 가격 지켜본 의자 있는데 드디어 살까 해",
+    "expected": "WANT",
+    "pred": "WANT",
+    "confidence": 0.99
+  },
+  {
+    "input": "두 달째 고민 중인 태블릿 이제 사려고",
+    "expected": "WANT",
+    "pred": "WANT",
+    "confidence": 0.99
+  },
+  {
+    "input": "반년 동안 돈 모았어. 카메라 렌즈 55만원 살 거야",
+    "expected": "WANT",
+    "pred": "WANT",
+    "confidence": 0.99
+  },
+  {
+    "input": "이틀 전에 이어폰이 고장 나서 아예 안 들려. 새로 살까",
+    "expected": "NEED",
+    "pred": "NEED",
+    "confidence": 0.99
+  }
+]

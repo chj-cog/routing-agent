@@ -1,0 +1,82 @@
+[
+  {
+    "trap": "가격 오독",
+    "input": "몇 달 고민한 V12 엔진 모형 키트, 150만원인데 살까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격 오독",
+    "input": "갤럭시 S25 엔트리 모델, 몇 달 고민했는데 130만원이래",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격 오독",
+    "input": "몇 달 고민한 1+1 유로2024 유니폼 말고 정품, 120만원",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격 오독",
+    "input": "작년부터 갖고 싶던 일본 카메라가 10만 5천엔이래. 살까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "가격 오독",
+    "input": "몇 달 지켜본 맥북이 $1.2k인데 결제할까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "관용어 기간",
+    "input": "이 가방 고민한 게 하루 이틀이 아니야. 12만원, 이제 살게",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "관용어 기간",
+    "input": "작심삼일도 한참 지났는데 그 스피커 7만원이 아직도 생각나",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "관용어 기간",
+    "input": "오늘내일한 고민이 아니야. 그 마우스 6만원 이제 산다",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "사겠다는 말 없음",
+    "input": "우산이 뒤집힌 채로 안 돌아와. 내일 비 온대",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "ASK"
+  },
+  {
+    "trap": "사겠다는 말 없음",
+    "input": "의자 바퀴 하나가 빠져서 자꾸 옆으로 기울어",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "ASK"
+  }
+]

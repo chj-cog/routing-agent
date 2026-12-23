@@ -1,0 +1,66 @@
+[
+  {
+    "trap": "부정문",
+    "input": "오래 원했다거나 그런 건 아니고 그냥 눈앞에 있길래 이 노트 살까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "미래 걱정",
+    "input": "밥솥 아직 쌩쌩한데 혹시 퍼질까 싶어서 하나 쟁여놓을까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "해결된 고장",
+    "input": "망가졌던 의자는 벌써 수리 끝. 근데 새 쿠션이 귀여워 보여",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "돌려 말한 고장",
+    "input": "선풍기가 덜덜거리기만 하고 날개가 꿈쩍도 안 해. 하나 장만해?",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "돌려 말한 소진",
+    "input": "치약 끝까지 짜고 가위로 잘라서 긁어 썼어. 오천원짜리 집어와도 되지?",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "돌려 말한 기간",
+    "input": "작년 여름부터 마음에 품어온 텐트 30만원, 이제 데려올까",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "남에게 묻는 말",
+    "input": "요새 너 갖고 싶은 거 있어?",
+    "expected_category": "OTHER",
+    "expected_action": "OUT_OF_SCOPE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "외화",
+    "input": "아마존에서 800유로짜리 시계, 해 넘게 고민했는데 결제할까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  }
+]

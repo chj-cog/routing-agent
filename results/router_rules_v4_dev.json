@@ -1,0 +1,457 @@
+{
+  "n": 52,
+  "accuracy": 0.788,
+  "macro_f1": 0.675,
+  "labels": [
+    "NEED",
+    "WANT",
+    "IMPULSE",
+    "OTHER"
+  ],
+  "confusion": [
+    [
+      14,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      20,
+      5
+    ],
+    [
+      1,
+      1,
+      0,
+      6
+    ]
+  ],
+  "mean_seconds": 0.0,
+  "version": "v4",
+  "rows": [
+    {
+      "id": "q01",
+      "input": "커피머신 18만9천원짜리 눈에 들어오는데 어때요? 지금은 드립으로 잘 마시고 있고 사면 매일 쓸 듯해요 ☕",
+      "gold": "IMPULSE",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q02",
+      "input": "ㅎㅇ 오늘 날씨 개춥다",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q04",
+      "input": "블루투스 스피커 딱 5만원 타임특가 떴다 ㄷㄷ 집에 하나 있긴 함",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '타임'"
+    },
+    {
+      "id": "q05",
+      "input": "청소기가 타는 냄새 나더니 죽어버림.. 45만원짜리 3개월 무이자로 긁을까 해",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '죽어버'"
+    },
+    {
+      "id": "q07",
+      "input": "시험 끝났으니까 나한테 주는 선물로 30만원짜리 향수 세트 바로 결제하려구 😎",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '선물로'"
+    },
+    {
+      "id": "q08",
+      "input": "친구들 다 샀대서 나도 그 캐릭터 키링 인형 살까 해 ㅋㅋ 3만9천원",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '살까'"
+    },
+    {
+      "id": "q09",
+      "input": "어제 산 무선이어폰 왼쪽이 안 들려;; 환불 되나?",
+      "gold": "OTHER",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '안 들'"
+    },
+    {
+      "id": "q10",
+      "input": "미러리스 카메라 딱 100만원짜리.. 폰으로 찍어도 되지만 취미로 제대로 해보고 싶어",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '해보고'"
+    },
+    {
+      "id": "q11",
+      "input": "오늘 팀장한테 깨져서 빡쳐.. 랜덤박스 12000원짜리라도 까야겠음",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '빡쳐'"
+    },
+    {
+      "id": "q12",
+      "input": "인스타 광고에 계속 뜨는 운동화 129,000원.. 신발장 꽉 찼는데 자꾸 눈이 가",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '광고'"
+    },
+    {
+      "id": "q13",
+      "input": "안 쓰는 자전거 당근에 팔려는데 얼마에 올려야 잘 나갈까",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q15",
+      "input": "최애 콜라보 굿즈 한정수량이라 곧 품절될듯!!!! 일단 사고 생각할까??",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '한정'"
+    },
+    {
+      "id": "q16",
+      "input": "로봇청소기 들이고 싶다.. 지금 무선청소기로도 주 3번 잘 밀고 있긴 한데 매번 직접 미는 거 귀찮아 죽겠음",
+      "gold": "WANT",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '들이고'"
+    },
+    {
+      "id": "q17",
+      "input": "전자책 리더기 갖고싶당 ㅎㅎ 159,000원! 폰으로도 읽긴 하는데 일주일에 3번은 볼 거 같아",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '갖고싶'"
+    },
+    {
+      "id": "q18",
+      "input": "홈쇼핑에서 에어프라이어 29만9천원 마감임박이라고 난리야. 집에 있는 것도 잘 돌아가는데 사은품이 혹해",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '마감'"
+    },
+    {
+      "id": "q19",
+      "input": "요즘 캠핑에 관심생겨서 의자 8만9천원짜리 보는중. 주1회는 나갈 생각!",
+      "gold": "IMPULSE",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q20",
+      "input": "밥솥이 아예 안 켜져;; 근데 쇼핑앱 보니까 19만원짜리가 오늘밤까지 반값이래!! 지금 질러?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '안 켜'"
+    },
+    {
+      "id": "q21",
+      "input": "세탁기가 탈수하다가 자꾸 멈춰요.. 껐다 켜도 똑같고 빨래가 계속 쌓이는 중이에요. 65만원 정도 생각하고 새로 사도 될까요?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '멈춰'"
+    },
+    {
+      "id": "q22",
+      "input": "키보드 멀쩡함. 근데 타건감 좋은 14만원짜리는 직장인 필수템 아니냐ㅋㅋ 주 4일은 두들김",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '멀쩡'"
+    },
+    {
+      "id": "q23",
+      "input": "우산 살 부러졋어ㅠ 낼 비온대 새로 사?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '부러'"
+    },
+    {
+      "id": "q24",
+      "input": "지금 모니터 하나로도 일은 되는데.. 듀얼 아니면 사람이 할 짓이 아님. 25만원이고 주 5일 씀. 이건 무조건 있어야 되는 거 맞지?",
+      "gold": "WANT",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '있어야'"
+    },
+    {
+      "id": "q25",
+      "input": "지난주에 시킨 패딩 아직도 배송준비중인데 이거 언제 와요?",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q26",
+      "input": "세제 똑 떨어짐 빨래해야되는데 ㅠ 대용량 29,900원 ㄱㄱ?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '똑 떨어'"
+    },
+    {
+      "id": "q27",
+      "input": "하나뿐인 겨울 코트 지퍼가 완전히 나갔어요ㅠ 봐둔 게 18만원인데 품절임박이라고 떠요. 출근할 때 입을 게 없어요",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '나갔'"
+    },
+    {
+      "id": "q28",
+      "input": "노트북이 살짝 느린 감은 있는데 과제하는 데 지장은 없어. 그래도 89만원짜리 새 거면 훨씬 쾌적할 것 같아서",
+      "gold": "WANT",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q29",
+      "input": "필카 감성 해보고 시퍼서 11만원짜리 보고잇음 폰카도 좋긴한데",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '해보고'"
+    },
+    {
+      "id": "q31",
+      "input": "후드티 49,000원 오늘까지만 세일이래!! 옷장에 후드 많긴 한데 ㅋㅋㅋ",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '오늘까지'"
+    },
+    {
+      "id": "q32",
+      "input": "부모님이 매일 쓰시던 혈압계가 고장났어요. 6만원대로 하나 새로 해드리려는데 괜찮을까요?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '고장'"
+    },
+    {
+      "id": "q33",
+      "input": "기타 배워보고 싶어졌어요. 일주일에 두 번은 칠 것 같은데 입문용 하나 사도 괜찮을까요?",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '사도'"
+    },
+    {
+      "id": "q34",
+      "input": "에어프라이어 샀는데 고구마 몇 도에 몇 분 돌려야 맛있음?",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q35",
+      "input": "내가 산 다음날 3만원 내렸어 ㅋㅋㅋㅋ 진짜 어이없네",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q36",
+      "input": "릴스에서 본 무드등 넘 이뻐서 장바구니 담음 ㅠㅠ 결제 갈길까",
+      "gold": "IMPULSE",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q37",
+      "input": "게임기 한정판 79만 예약 오늘 마감;; 전부터 갖고싶긴 했는데 이번 놓치면 끝이래서 손이 떨림",
+      "gold": "WANT",
+      "pred": "WANT",
+      "confidence": 1.0,
+      "reason": "키워드 '전부터'"
+    },
+    {
+      "id": "q38",
+      "input": "한정판 운동화 70만짜리 매물 떳는데 통장 텅장이라 카드론 땡겨서라도 살가..?",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '한정'"
+    },
+    {
+      "id": "q39",
+      "input": "자전거 80만원짜리 10개월 할부로 살까 지금 타는 것도 굴러가긴 하는데 더 좋은 거 타고싶음",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '살까'"
+    },
+    {
+      "id": "q41",
+      "input": "만년필로 매일 일기쓰면 멋잇을거 같은데 볼펜도 잘 나오긴함 ㅋㅋ 살까말까",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '살까'"
+    },
+    {
+      "id": "q42",
+      "input": "충전 케이블 피복 다 벗겨져서 이제 아예 안 됨 ㅋㅋ 마침 1+1 행사하던데 9,900원",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '벗겨'"
+    },
+    {
+      "id": "q43",
+      "input": "와플 기계 12만9천원짜리 넘 귀엽다 (´▽`) 집에서 구워먹어 보고 싶어",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '귀엽'"
+    },
+    {
+      "id": "q44",
+      "input": "프린터 잉크 다떨어졋는데 낼까지 과제 뽑아야됨;; 정품 3만8천원인데 살까",
+      "gold": "NEED",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '살까'"
+    },
+    {
+      "id": "q45",
+      "input": "홈쇼핑 오메가3 6개월치 89,000원 매진임박이래 ㄷㄷ 평소 안 먹는데 쟁여둘까",
+      "gold": "IMPULSE",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q46",
+      "input": "헤드폰 99만원.. 지금 이어폰도 잘 들리긴 해. 그래도 음질 좋은 걸로 매일 듣고 싶음",
+      "gold": "IMPULSE",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    },
+    {
+      "id": "q47",
+      "input": "노트북 배터리 오래 쓸라면 충전기 계속 꼽아놔도 되냐",
+      "gold": "OTHER",
+      "pred": "WANT",
+      "confidence": 1.0,
+      "reason": "키워드 '오래'"
+    },
+    {
+      "id": "q48",
+      "input": "한정 컬러 명품백 320만 지금 아님 못 구한대 ㅠ 눈 딱 감고 지를까",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '한정'"
+    },
+    {
+      "id": "q49",
+      "input": "다음주 면접인데 구두가 한 켤레도 없습니다. 운동화 신고 갈 수는 없어서 12만원대로 보고 있어요.",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '없어서'"
+    },
+    {
+      "id": "q50",
+      "input": "폰 액정 나가서 화면이 아예 안 보여 ㅠㅠ 카톡이랑 유튜브만 하는데 젤 좋은 최신형 99만원짜리 사려고",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '나가서'"
+    },
+    {
+      "id": "q51",
+      "input": "냉장고 고장나서 음식 다 상하게 생김ㅠㅠ 마침 행사해서 이백이라는데 바로 사?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '고장'"
+    },
+    {
+      "id": "q52",
+      "input": "키보드 자판 몇 개가 안 눌려서 보고서 치기 힘듦. 이왕 사는 거 35만짜리 풀옵션 커스텀 기계식 갈까? 하는 건 문서작업뿐",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '안 눌'"
+    },
+    {
+      "id": "q53",
+      "input": "노트북이 부팅이 안 됩니다. 수리점에서도 못 살린대요. 업무에 써야 해서 150만원대로 보고 있어요.",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '못 살린'"
+    },
+    {
+      "id": "q56",
+      "input": "이사 오고 책상이 없어서 바닥에 엎드려 공부하는데 진짜 집중 안 됨. 하나 들여도 되겠지?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 1.0,
+      "reason": "키워드 '없어서'"
+    },
+    {
+      "id": "q58",
+      "input": "지금 태블릿 잘 되는데 연말세일로 45만까지 내려감. 인강 들을 때 쓰면 되니까 이득 아님??",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '잘 되'"
+    },
+    {
+      "id": "q59",
+      "input": "야근 삼일째라 보상심리 ㅈㄴ 올라옴.. 아무튼 게이밍 마우스 새거 살래 지금꺼 잘되긴함ㅋ",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "키워드 '보상'"
+    },
+    {
+      "id": "q60",
+      "input": "드디어 택배 도착!! 새 가방 개이쁨 ㅎㅎㅎ",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.0,
+      "reason": "걸린 키워드 없음"
+    }
+  ]
+}

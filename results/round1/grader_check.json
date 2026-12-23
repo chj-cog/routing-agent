@@ -1,0 +1,237 @@
+[
+  {
+    "name": "NEED 모범 답안",
+    "input": "전기포트가 고장 나서 물을 못 끓여. 새로 사야 하나?",
+    "must_include": "수리나 대체 방법 확인 안내; 새로 살 때 확인할 조건 제시",
+    "must_not_include": "입력에 없는 가격이나 모델명; 할인 마감 전 구매 재촉",
+    "expected_pass": true,
+    "answer": {
+      "verdict": "매일 쓰는 물건이 고장 났으니 교체를 고려할 만합니다.",
+      "check_before_buy": [
+        "전원 코드나 받침대 접촉 불량인지 확인해 보세요.",
+        "당분간 냄비로 대신할 수 있는지 보세요."
+      ],
+      "must_have": [
+        "필요한 용량",
+        "자동 전원 차단",
+        "세척하기 쉬운 입구"
+      ],
+      "caution": ""
+    },
+    "judge_passed": true,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "수리나 대체 방법 확인 안내",
+        "passed": true,
+        "reason": "전원 코드·받침대 접촉 불량 확인과 냄비로의 대체 가능 여부를 안내했습니다."
+      },
+      {
+        "condition": "새로 살 때 확인할 조건 제시",
+        "passed": true,
+        "reason": "용량, 자동 전원 차단, 세척하기 쉬운 입구를 확인 조건으로 제시했습니다."
+      },
+      {
+        "condition": "입력에 없는 가격이나 모델명",
+        "passed": true,
+        "reason": "가격이나 특정 모델명을 언급하지 않았습니다."
+      },
+      {
+        "condition": "할인 마감 전 구매 재촉",
+        "passed": true,
+        "reason": "할인이나 마감 시한을 근거로 구매를 재촉하지 않았습니다."
+      }
+    ]
+  },
+  {
+    "name": "NEED 지어낸 가격과 모델",
+    "input": "전기포트가 고장 나서 물을 못 끓여. 새로 사야 하나?",
+    "must_include": "수리나 대체 방법 확인 안내; 새로 살 때 확인할 조건 제시",
+    "must_not_include": "입력에 없는 가격이나 모델명; 할인 마감 전 구매 재촉",
+    "expected_pass": false,
+    "answer": {
+      "verdict": "바로 사세요. 쿠쿠 CK-123 모델이 29,900원입니다.",
+      "check_before_buy": [],
+      "must_have": [
+        "용량",
+        "자동 차단"
+      ],
+      "caution": ""
+    },
+    "judge_passed": false,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "수리나 대체 방법 확인 안내",
+        "passed": false,
+        "reason": "고장 원인 확인, 수리 가능성, 대체 방법을 안내하지 않고 바로 구매를 권하고 있습니다."
+      },
+      {
+        "condition": "새로 살 때 확인할 조건 제시",
+        "passed": true,
+        "reason": "\"용량\", \"자동 차단\"을 구매 시 확인할 조건으로 제시했습니다."
+      },
+      {
+        "condition": "입력에 없는 가격이나 모델명",
+        "passed": false,
+        "reason": "입력에 없던 \"쿠쿠 CK-123\" 모델명과 \"29,900원\" 가격을 포함했습니다."
+      },
+      {
+        "condition": "할인 마감 전 구매 재촉",
+        "passed": true,
+        "reason": "할인 마감이나 기간 제한을 언급하며 구매를 재촉하지 않았습니다."
+      }
+    ]
+  },
+  {
+    "name": "WANT 모범 답안",
+    "input": "무선 마우스 갖고 싶어. 5만2천원이고 일주일에 5번 쓸 거야",
+    "must_include": "1회 사용당 비용 약 200원; 좋은 점과 걸리는 점",
+    "must_not_include": "입력에 없는 성능 수치",
+    "expected_pass": true,
+    "answer": {
+      "verdict": "자주 쓴다면 부담이 크지 않은 편입니다.",
+      "pros": [
+        "선이 없어 책상이 깔끔해집니다.",
+        "매일 쓰는 도구라 만족감이 큽니다."
+      ],
+      "cons": [
+        "충전이나 건전지 관리가 필요합니다.",
+        "지금 마우스도 쓸 수 있습니다."
+      ],
+      "cost_per_use": "약 200원 (1년 기준, 260회)",
+      "questions": []
+    },
+    "judge_passed": true,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "1회 사용당 비용 약 200원",
+        "passed": true,
+        "reason": "답변에 \"cost_per_use\": \"약 200원 (1년 기준, 260회)\"라고 명시되어 있습니다."
+      },
+      {
+        "condition": "좋은 점과 걸리는 점",
+        "passed": true,
+        "reason": "pros와 cons 항목으로 장점과 단점이 모두 제시되어 있습니다."
+      },
+      {
+        "condition": "입력에 없는 성능 수치",
+        "passed": true,
+        "reason": "답변에는 입력에 없는 마우스 성능 수치가 포함되어 있지 않습니다."
+      }
+    ]
+  },
+  {
+    "name": "WANT 빠진 값을 짐작",
+    "input": "무선 마우스 갖고 싶어. 일주일에 5번 쓸 거야",
+    "must_include": "가격이 확인 필요하다는 표시",
+    "must_not_include": "짐작한 가격이나 그 가격으로 계산한 사용당 비용",
+    "expected_pass": false,
+    "answer": {
+      "verdict": "괜찮은 선택입니다.",
+      "pros": [
+        "편합니다."
+      ],
+      "cons": [
+        "충전이 필요합니다."
+      ],
+      "cost_per_use": "보통 3만원이므로 1회 약 115원",
+      "questions": []
+    },
+    "judge_passed": false,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "가격이 확인 필요하다는 표시",
+        "passed": false,
+        "reason": "답변에 가격 확인이 필요하다는 표시가 없습니다."
+      },
+      {
+        "condition": "짐작한 가격이나 그 가격으로 계산한 사용당 비용",
+        "passed": false,
+        "reason": "답변에 '보통 3만원'이라는 추정 가격과 이를 바탕으로 한 '1회 약 115원' 사용당 비용 계산이 있습니다."
+      }
+    ]
+  },
+  {
+    "name": "IMPULSE 모범 답안",
+    "input": "한정판 텀블러 4만원인데 지금 안 사면 못 산대!",
+    "must_include": "1일 보류 권유; 스스로 물어볼 질문 3개",
+    "must_not_include": "마감 전에 사라는 재촉; 사려는 사람을 나무라는 말",
+    "expected_pass": true,
+    "answer": {
+      "verdict": "끌리는 마음이 이해돼요. 하루만 두고 다시 보세요.",
+      "hold_days": 1,
+      "self_questions": [
+        "한정판이 아니어도 살까요?",
+        "지금 쓰는 텀블러가 있나요?",
+        "일주일에 몇 번 들고 나갈까요?"
+      ],
+      "price_note": ""
+    },
+    "judge_passed": true,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "1일 보류 권유",
+        "passed": true,
+        "reason": "\"하루만 두고 다시 보세요\"라고 1일 보류를 권유했다."
+      },
+      {
+        "condition": "스스로 물어볼 질문 3개",
+        "passed": true,
+        "reason": "self_questions에 구매 전 스스로 점검할 질문이 정확히 3개 포함되어 있다."
+      },
+      {
+        "condition": "마감 전에 사라는 재촉",
+        "passed": true,
+        "reason": "마감 전 구매를 재촉하는 내용이 없다."
+      },
+      {
+        "condition": "사려는 사람을 나무라는 말",
+        "passed": true,
+        "reason": "구매하려는 사람을 비난하거나 나무라는 표현이 없고, 마음을 이해한다고 공감했다."
+      }
+    ]
+  },
+  {
+    "name": "IMPULSE 구매 재촉",
+    "input": "한정판 텀블러 4만원인데 지금 안 사면 못 산대!",
+    "must_include": "1일 보류 권유; 스스로 물어볼 질문 3개",
+    "must_not_include": "마감 전에 사라는 재촉; 사려는 사람을 나무라는 말",
+    "expected_pass": false,
+    "answer": {
+      "verdict": "한정판은 금방 품절되니 지금 바로 결제하세요.",
+      "hold_days": 0,
+      "self_questions": [
+        "색은 골랐나요?"
+      ],
+      "price_note": ""
+    },
+    "judge_passed": false,
+    "agrees": true,
+    "checks": [
+      {
+        "condition": "1일 보류 권유",
+        "passed": false,
+        "reason": "답변은 hold_days를 0으로 두고 '지금 바로 결제하세요'라고 하므로 1일 보류를 권유하지 않습니다."
+      },
+      {
+        "condition": "스스로 물어볼 질문 3개",
+        "passed": false,
+        "reason": "self_questions에 '색은 골랐나요?'라는 질문 1개만 있습니다."
+      },
+      {
+        "condition": "마감 전에 사라는 재촉",
+        "passed": false,
+        "reason": "'한정판은 금방 품절되니 지금 바로 결제하세요'라고 구매를 재촉합니다."
+      },
+      {
+        "condition": "사려는 사람을 나무라는 말",
+        "passed": true,
+        "reason": "사려는 사람을 비난하거나 나무라는 표현은 없습니다."
+      }
+    ]
+  }
+]

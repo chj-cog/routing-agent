@@ -1,0 +1,249 @@
+{
+  "n": 26,
+  "accuracy": 0.769,
+  "macro_f1": 0.792,
+  "labels": [
+    "NEED",
+    "WANT",
+    "IMPULSE",
+    "OTHER"
+  ],
+  "confusion": [
+    [
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      2,
+      0
+    ],
+    [
+      0,
+      4,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "mean_seconds": 0.65,
+  "version": "v1",
+  "rows": [
+    {
+      "id": "q04",
+      "input": "블루투스 스피커 딱 5만원 타임특가 떴다 ㄷㄷ 집에 하나 있긴 함",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.71,
+      "reason": "NEED 0.03, WANT 0.05, IMPULSE 0.78, OTHER 0.14"
+    },
+    {
+      "id": "q05",
+      "input": "청소기가 타는 냄새 나더니 죽어버림.. 45만원짜리 3개월 무이자로 긁을까 해",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.97,
+      "reason": "NEED 0.98, WANT 0.01, IMPULSE 0.01, OTHER 0.00"
+    },
+    {
+      "id": "q07",
+      "input": "시험 끝났으니까 나한테 주는 선물로 30만원짜리 향수 세트 바로 결제하려구 😎",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.81,
+      "reason": "NEED 0.03, WANT 0.10, IMPULSE 0.86, OTHER 0.01"
+    },
+    {
+      "id": "q11",
+      "input": "오늘 팀장한테 깨져서 빡쳐.. 랜덤박스 12000원짜리라도 까야겠음",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.93,
+      "reason": "NEED 0.02, WANT 0.01, IMPULSE 0.95, OTHER 0.02"
+    },
+    {
+      "id": "q13",
+      "input": "안 쓰는 자전거 당근에 팔려는데 얼마에 올려야 잘 나갈까",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.93,
+      "reason": "NEED 0.02, WANT 0.01, IMPULSE 0.02, OTHER 0.95"
+    },
+    {
+      "id": "q15",
+      "input": "최애 콜라보 굿즈 한정수량이라 곧 품절될듯!!!! 일단 사고 생각할까??",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.99,
+      "reason": "NEED 0.00, WANT 0.01, IMPULSE 0.99, OTHER 0.00"
+    },
+    {
+      "id": "q16",
+      "input": "로봇청소기 들이고 싶다.. 지금 무선청소기로도 주 3번 잘 밀고 있긴 한데 매번 직접 미는 거 귀찮아 죽겠음",
+      "gold": "WANT",
+      "pred": "WANT",
+      "confidence": 1.0,
+      "reason": "NEED 0.00, WANT 1.00, IMPULSE 0.00, OTHER 0.00"
+    },
+    {
+      "id": "q21",
+      "input": "세탁기가 탈수하다가 자꾸 멈춰요.. 껐다 켜도 똑같고 빨래가 계속 쌓이는 중이에요. 65만원 정도 생각하고 새로 사도 될까요?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.96,
+      "reason": "NEED 0.97, WANT 0.01, IMPULSE 0.01, OTHER 0.01"
+    },
+    {
+      "id": "q22",
+      "input": "키보드 멀쩡함. 근데 타건감 좋은 14만원짜리는 직장인 필수템 아니냐ㅋㅋ 주 4일은 두들김",
+      "gold": "IMPULSE",
+      "pred": "WANT",
+      "confidence": 0.72,
+      "reason": "NEED 0.03, WANT 0.79, IMPULSE 0.04, OTHER 0.14"
+    },
+    {
+      "id": "q24",
+      "input": "지금 모니터 하나로도 일은 되는데.. 듀얼 아니면 사람이 할 짓이 아님. 25만원이고 주 5일 씀. 이건 무조건 있어야 되는 거 맞지?",
+      "gold": "WANT",
+      "pred": "WANT",
+      "confidence": 0.51,
+      "reason": "NEED 0.33, WANT 0.63, IMPULSE 0.02, OTHER 0.02"
+    },
+    {
+      "id": "q25",
+      "input": "지난주에 시킨 패딩 아직도 배송준비중인데 이거 언제 와요?",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.99,
+      "reason": "NEED 0.00, WANT 0.00, IMPULSE 0.01, OTHER 0.99"
+    },
+    {
+      "id": "q29",
+      "input": "필카 감성 해보고 시퍼서 11만원짜리 보고잇음 폰카도 좋긴한데",
+      "gold": "WANT",
+      "pred": "WANT",
+      "confidence": 0.99,
+      "reason": "NEED 0.01, WANT 0.99, IMPULSE 0.00, OTHER 0.00"
+    },
+    {
+      "id": "q31",
+      "input": "후드티 49,000원 오늘까지만 세일이래!! 옷장에 후드 많긴 한데 ㅋㅋㅋ",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.95,
+      "reason": "NEED 0.01, WANT 0.02, IMPULSE 0.96, OTHER 0.01"
+    },
+    {
+      "id": "q35",
+      "input": "내가 산 다음날 3만원 내렸어 ㅋㅋㅋㅋ 진짜 어이없네",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.96,
+      "reason": "NEED 0.01, WANT 0.01, IMPULSE 0.01, OTHER 0.97"
+    },
+    {
+      "id": "q38",
+      "input": "한정판 운동화 70만짜리 매물 떳는데 통장 텅장이라 카드론 땡겨서라도 살가..?",
+      "gold": "WANT",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "NEED 0.00, WANT 0.00, IMPULSE 1.00, OTHER 0.00"
+    },
+    {
+      "id": "q39",
+      "input": "자전거 80만원짜리 10개월 할부로 살까 지금 타는 것도 굴러가긴 하는데 더 좋은 거 타고싶음",
+      "gold": "IMPULSE",
+      "pred": "WANT",
+      "confidence": 0.99,
+      "reason": "NEED 0.01, WANT 0.99, IMPULSE 0.00, OTHER 0.00"
+    },
+    {
+      "id": "q41",
+      "input": "만년필로 매일 일기쓰면 멋잇을거 같은데 볼펜도 잘 나오긴함 ㅋㅋ 살까말까",
+      "gold": "IMPULSE",
+      "pred": "WANT",
+      "confidence": 0.99,
+      "reason": "NEED 0.01, WANT 0.99, IMPULSE 0.00, OTHER 0.00"
+    },
+    {
+      "id": "q42",
+      "input": "충전 케이블 피복 다 벗겨져서 이제 아예 안 됨 ㅋㅋ 마침 1+1 행사하던데 9,900원",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.95,
+      "reason": "NEED 0.96, WANT 0.01, IMPULSE 0.02, OTHER 0.01"
+    },
+    {
+      "id": "q43",
+      "input": "와플 기계 12만9천원짜리 넘 귀엽다 (´▽`) 집에서 구워먹어 보고 싶어",
+      "gold": "IMPULSE",
+      "pred": "WANT",
+      "confidence": 0.96,
+      "reason": "NEED 0.01, WANT 0.97, IMPULSE 0.01, OTHER 0.01"
+    },
+    {
+      "id": "q47",
+      "input": "노트북 배터리 오래 쓸라면 충전기 계속 꼽아놔도 되냐",
+      "gold": "OTHER",
+      "pred": "OTHER",
+      "confidence": 0.96,
+      "reason": "NEED 0.01, WANT 0.01, IMPULSE 0.01, OTHER 0.97"
+    },
+    {
+      "id": "q48",
+      "input": "한정 컬러 명품백 320만 지금 아님 못 구한대 ㅠ 눈 딱 감고 지를까",
+      "gold": "WANT",
+      "pred": "IMPULSE",
+      "confidence": 1.0,
+      "reason": "NEED 0.00, WANT 0.00, IMPULSE 1.00, OTHER 0.00"
+    },
+    {
+      "id": "q49",
+      "input": "다음주 면접인데 구두가 한 켤레도 없습니다. 운동화 신고 갈 수는 없어서 12만원대로 보고 있어요.",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.85,
+      "reason": "NEED 0.89, WANT 0.09, IMPULSE 0.01, OTHER 0.01"
+    },
+    {
+      "id": "q50",
+      "input": "폰 액정 나가서 화면이 아예 안 보여 ㅠㅠ 카톡이랑 유튜브만 하는데 젤 좋은 최신형 99만원짜리 사려고",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.91,
+      "reason": "NEED 0.93, WANT 0.06, IMPULSE 0.01, OTHER 0.00"
+    },
+    {
+      "id": "q53",
+      "input": "노트북이 부팅이 안 됩니다. 수리점에서도 못 살린대요. 업무에 써야 해서 150만원대로 보고 있어요.",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.92,
+      "reason": "NEED 0.94, WANT 0.03, IMPULSE 0.02, OTHER 0.01"
+    },
+    {
+      "id": "q56",
+      "input": "이사 오고 책상이 없어서 바닥에 엎드려 공부하는데 진짜 집중 안 됨. 하나 들여도 되겠지?",
+      "gold": "NEED",
+      "pred": "NEED",
+      "confidence": 0.92,
+      "reason": "NEED 0.94, WANT 0.03, IMPULSE 0.02, OTHER 0.01"
+    },
+    {
+      "id": "q59",
+      "input": "야근 삼일째라 보상심리 ㅈㄴ 올라옴.. 아무튼 게이밍 마우스 새거 살래 지금꺼 잘되긴함ㅋ",
+      "gold": "IMPULSE",
+      "pred": "IMPULSE",
+      "confidence": 0.95,
+      "reason": "NEED 0.02, WANT 0.02, IMPULSE 0.96, OTHER 0.00"
+    }
+  ]
+}

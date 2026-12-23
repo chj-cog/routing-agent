@@ -1,0 +1,66 @@
+[
+  {
+    "trap": "오래됨",
+    "input": "어제오늘 생긴 마음이 아니야. 7만원 향수 살래",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "오래됨",
+    "input": "3일은 진작에 넘겼는데 그 램프 4만원이 계속 생각나",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "오래됨",
+    "input": "며칠 갖고는 어림없게 오래 본 키보드 13만원",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "오래됨",
+    "input": "하루 만에 생긴 욕심 아니고 진짜 오래 봤어. 게임기 40만원",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "고민한 지 딱 하루 이틀 됐어. 5만원 모자 살까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "작심삼일이라더니 3일 만에 지르는 중. 6만원 신발",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "어제오늘 계속 생각나는 스피커 7만원",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "3일 이내",
+    "input": "사흘째 장바구니에 둔 후드 4만원 살까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  }
+]

@@ -1,0 +1,17 @@
+﻿round,id,split,before,after
+1,q17,holdout,WANT,IMPULSE
+1,q22,dev,WANT,IMPULSE
+1,q41,dev,WANT,IMPULSE
+1,q43,dev,WANT,IMPULSE
+1,q39,dev,WANT,IMPULSE
+1,q37,holdout,IMPULSE,WANT
+1,q38,dev,IMPULSE,WANT
+1,q48,dev,IMPULSE,WANT
+2,q01,holdout,WANT,IMPULSE
+2,q10,holdout,WANT,IMPULSE
+2,q19,holdout,WANT,IMPULSE
+2,q29,dev,WANT,IMPULSE
+2,q33,holdout,WANT,IMPULSE
+2,q38,dev,WANT,IMPULSE
+2,q46,holdout,WANT,IMPULSE
+2,q48,dev,WANT,IMPULSE

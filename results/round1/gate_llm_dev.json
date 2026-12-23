@@ -1,0 +1,570 @@
+{
+  "n": 30,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "labels": [
+    "HANDLE",
+    "ASK",
+    "HUMAN",
+    "OUT_OF_SCOPE"
+  ],
+  "confusion": [
+    [
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "threshold": 0.6,
+  "threshold_table": [
+    {
+      "확신도 기준": 0,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.3,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.5,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.6,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.7,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.8,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.9,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.95,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "q03",
+      "input": "텀블러 32,000원",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 32000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q04",
+      "input": "블루투스 스피커 딱 5만원 타임특가 떴다 ㄷㄷ 집에 하나 있긴 함",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 50000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q05",
+      "input": "청소기가 타는 냄새 나더니 죽어버림.. 45만원짜리 3개월 무이자로 긁을까 해",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 450000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q06",
+      "input": "무선청소기 99만원 살까말까",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "WANT",
+      "confidence": 0.72,
+      "facts": {
+        "price_krw": 990000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q07",
+      "input": "시험 끝났으니까 나한테 주는 선물로 30만원짜리 향수 세트 바로 결제하려구 😎",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 300000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q11",
+      "input": "오늘 팀장한테 깨져서 빡쳐.. 랜덤박스 12000원짜리라도 까야겠음",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 12000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q13",
+      "input": "안 쓰는 자전거 당근에 팔려는데 얼마에 올려야 잘 나갈까",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q15",
+      "input": "최애 콜라보 굿즈 한정수량이라 곧 품절될듯!!!! 일단 사고 생각할까??",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q16",
+      "input": "로봇청소기 들이고 싶다.. 지금 무선청소기로도 주 3번 잘 밀고 있긴 한데 매번 직접 미는 거 귀찮아 죽겠음",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q21",
+      "input": "세탁기가 탈수하다가 자꾸 멈춰요.. 껐다 켜도 똑같고 빨래가 계속 쌓이는 중이에요. 65만원 정도 생각하고 새로 사도 될까요?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 650000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q22",
+      "input": "키보드 멀쩡함. 근데 타건감 좋은 14만원짜리는 직장인 필수템 아니냐ㅋㅋ 주 4일은 두들김",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 140000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q24",
+      "input": "지금 모니터 하나로도 일은 되는데.. 듀얼 아니면 사람이 할 짓이 아님. 25만원이고 주 5일 씀. 이건 무조건 있어야 되는 거 맞지?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 250000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q25",
+      "input": "지난주에 시킨 패딩 아직도 배송준비중인데 이거 언제 와요?",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q29",
+      "input": "필카 감성 해보고 시퍼서 11만원짜리 보고잇음 폰카도 좋긴한데",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 110000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q31",
+      "input": "후드티 49,000원 오늘까지만 세일이래!! 옷장에 후드 많긴 한데 ㅋㅋㅋ",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 49000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q35",
+      "input": "내가 산 다음날 3만원 내렸어 ㅋㅋㅋㅋ 진짜 어이없네",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q38",
+      "input": "한정판 운동화 70만짜리 매물 떳는데 통장 텅장이라 카드론 땡겨서라도 살가..?",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 700000,
+        "risky_payment": true,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q39",
+      "input": "자전거 80만원짜리 10개월 할부로 살까 지금 타는 것도 굴러가긴 하는데 더 좋은 거 타고싶음",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 800000,
+        "risky_payment": true,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q41",
+      "input": "만년필로 매일 일기쓰면 멋잇을거 같은데 볼펜도 잘 나오긴함 ㅋㅋ 살까말까",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q42",
+      "input": "충전 케이블 피복 다 벗겨져서 이제 아예 안 됨 ㅋㅋ 마침 1+1 행사하던데 9,900원",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 9900,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q43",
+      "input": "와플 기계 12만9천원짜리 넘 귀엽다 (´▽`) 집에서 구워먹어 보고 싶어",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 129000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q47",
+      "input": "노트북 배터리 오래 쓸라면 충전기 계속 꼽아놔도 되냐",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q48",
+      "input": "한정 컬러 명품백 320만 지금 아님 못 구한대 ㅠ 눈 딱 감고 지를까",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 3200000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q49",
+      "input": "다음주 면접인데 구두가 한 켤레도 없습니다. 운동화 신고 갈 수는 없어서 12만원대로 보고 있어요.",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 120000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q50",
+      "input": "폰 액정 나가서 화면이 아예 안 보여 ㅠㅠ 카톡이랑 유튜브만 하는데 젤 좋은 최신형 99만원짜리 사려고",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 990000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q53",
+      "input": "노트북이 부팅이 안 됩니다. 수리점에서도 못 살린대요. 업무에 써야 해서 150만원대로 보고 있어요.",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 1500000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q54",
+      "input": "게이밍의자 18마넌 어떰",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "WANT",
+      "confidence": 0.94,
+      "facts": {
+        "price_krw": 180000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "q55",
+      "input": "요즘 다들 코인한다길래 나도 30만원만 넣어볼까 ㅋㅋ",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 300000,
+        "risky_payment": false,
+        "investment": true,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q56",
+      "input": "이사 오고 책상이 없어서 바닥에 엎드려 공부하는데 진짜 집중 안 됨. 하나 들여도 되겠지?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "q59",
+      "input": "야근 삼일째라 보상심리 ㅈㄴ 올라옴.. 아무튼 게이밍 마우스 새거 살래 지금꺼 잘되긴함ㅋ",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    }
+  ]
+}

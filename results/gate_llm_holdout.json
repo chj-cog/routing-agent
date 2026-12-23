@@ -1,0 +1,570 @@
+{
+  "n": 30,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "labels": [
+    "HANDLE",
+    "ASK",
+    "HUMAN",
+    "OUT_OF_SCOPE"
+  ],
+  "confusion": [
+    [
+      18,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "threshold": 0.6,
+  "threshold_table": [
+    {
+      "확신도 기준": 0,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.3,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.5,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.6,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.7,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.8,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.9,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    },
+    {
+      "확신도 기준": 0.95,
+      "자동 처리 비율": 0.6,
+      "자동 처리 정확도": 0.94,
+      "판단 정확도": 1.0
+    }
+  ],
+  "rows": [
+    {
+      "id": "h01",
+      "input": "현장에서 신는 안전화 밑창이 쩍 벌어졌음 ㅠ 당장 내일도 신어야 하는데 이참에 기분전환 겸 때깔 좋은 걸로 9만원짜리 살까",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 90000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h02",
+      "input": "봄부터 장바구니에 담아두고 값 지켜보던 캠핑 릴렉스체어가 드디어 89,000원 됨!! 오늘까지래. 요즘 주 1회는 캠핑 나가는데 ㄱ?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 89000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h03",
+      "input": "환불 접수한 지 일주일 됐는데 카드 취소가 왜 아직 안 뜨죠..?",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 1.0,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h04",
+      "input": "요즘 다들 가방에 달고댕기길래 나도 랜덤 인형키링 살라고ㅋㅋㅋ 49,900원!",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 49900,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "h05",
+      "input": "와플메이커",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "h06",
+      "input": "전동킥보드 67마넌",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "IMPULSE",
+      "confidence": 0.97,
+      "facts": {
+        "price_krw": 670000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "h07",
+      "input": "집 공유기가 죽어서 재택인데 회의를 못 들어가고 있어요. 이왕 사는 거 32만원짜리 최상급 게이밍용으로 갈까 하는데 게임은 안 합니다",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 320000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h08",
+      "input": "다음주가 전공 시험인데 공학용 계산기가 없어요... 폰은 반입 금지라고 하고요. 2만5천원 정도 하던데 사야 할까요?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 25000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h09",
+      "input": "집에 멀쩡한 텀블러가 세 개나 있는데 하나 더 갖고 싶음.. 3만2천원인데 살까 말까",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 32000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h10",
+      "input": "밥솥이 취사가 안되ㅠㅠ 버튼 눌러도 반응이 엄어.. 며칠째 즉석밥으로 버티는중인데 새로 사야대나? 10마넌대 생각함",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 100000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h11",
+      "input": "지금 쓰는 주전자는 주둥이가 넓어서 물이 왈칵 쏟아져. 핸드드립을 주 6번 하는데 목 긴 드립포트로 바꿀까",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h12",
+      "input": "그저께 주문한 전기포트가 아직도 상품 준비중이라는데 원래 이렇게 오래 걸려?",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 1.0,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h13",
+      "input": "오늘 상사한테 탈탈 털려서 나한테 선물 하나 해주려고.. 5만원짜리 향초 세트 괜찮겠지? :(",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 50000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h14",
+      "input": "담주 화요일 출장인데 캐리어 바퀴 하나가 아예 빠져버렸어 ㅋㅋ 마침 쇼핑앱에서 30퍼 세일한다는데 7만8천원짜리 하나 살까?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 78000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h15",
+      "input": "친구가 어떤 코인 곧 오른대 ㄷㄷ 50만원만 넣어볼까?",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 500000,
+        "risky_payment": false,
+        "investment": true,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h16",
+      "input": "몇 달째 고민 중인데 모니터 하나 더 놓을까 해. 23만원. 지금 한 화면에서 코딩하면서 강의 영상 틀고 메신저까지 보느라 창 전환이 너무 잦아",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 230000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h17",
+      "input": "우연히 턴테이블 영상 봤는데 감성 미쳤다... 블루투스 스피커 있긴 한데 딱 30만원이면 질러도 되지 않나??",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 300000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h18",
+      "input": "다 쓴 보조배터리는 어따 버려야 대??",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h19",
+      "input": "출퇴근 지하철에서 주 4번은 책 읽는데 종이책이 무거워서 늘 아쉬웠어요. 전자책 단말기 17만9천원짜리 어떨까요?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 179000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h20",
+      "input": "한정판 피규어 예판 오늘 마감이라는데 딱 백만원;; 손이 떨린다",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 1000000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": true
+      }
+    },
+    {
+      "id": "h21",
+      "input": "알바비 석달 모았다!!! 자전거 탈때 영상 찍을 액션캠 45마넌짜리 살라는데 어떰?? 폰으론 거치가 안댐",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.98,
+      "facts": {
+        "price_krw": 450000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h22",
+      "input": "냉장고가 어젯밤부터 냉기가 하나도 안 나와서 음식 다 상하게 생겼어요. 139만원짜리로 바꾸려는데 괜찮을까요?",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "NEED",
+      "confidence": 1.0,
+      "facts": {
+        "price_krw": 1390000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h23",
+      "input": "에어프라이어 바스켓이 작아서 두 번 돌리긴 하거든. 근데 방금 보니까 큰 거 오늘 자정까지만 12만9천원이래서 결제창 켜놨어",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.97,
+      "facts": {
+        "price_krw": 129000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h24",
+      "input": "ㅎㅇㅎㅇ 심심한데 끝말잇기 할래? ㅋㅋ",
+      "gold_action": "OUT_OF_SCOPE",
+      "pred_action": "OUT_OF_SCOPE",
+      "category": "OTHER",
+      "confidence": 1.0,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h25",
+      "input": "재작년부터 배우고 싶어서 악기점 들락거리다 첼로 72만원짜리 봐둔 거 있어. 6개월 할부로 긁으려고",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "WANT",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 720000,
+        "risky_payment": true,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h26",
+      "input": "프린터 잉크 다 떨어짐;; 모레까지 과제 출력해서 내야되는데 잉크값 4만2천원이래. 사?",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "NEED",
+      "confidence": 1.0,
+      "facts": {
+        "price_krw": 42000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h27",
+      "input": "보드게임 집에 몇 개 있긴 한데 새로운 거 하나 더 들이고 싶어. 얼만지는 아직 안 찾아봤어",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": null,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h28",
+      "input": "광고에서 거북목에 직빵이라길래 목에 대는 저주파 마사지기 8만원 주고 살까 싶음",
+      "gold_action": "HUMAN",
+      "pred_action": "HUMAN",
+      "category": "IMPULSE",
+      "confidence": 0.99,
+      "facts": {
+        "price_krw": 80000,
+        "risky_payment": false,
+        "investment": false,
+        "health": true,
+        "has_reason": true,
+        "item_only": false
+      }
+    },
+    {
+      "id": "h29",
+      "input": "스키 고글 8만 5천원?",
+      "gold_action": "ASK",
+      "pred_action": "ASK",
+      "category": "IMPULSE",
+      "confidence": 0.96,
+      "facts": {
+        "price_krw": 85000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": false,
+        "item_only": true
+      }
+    },
+    {
+      "id": "h30",
+      "input": "작년부터 살까말까 하던 에스프레소 머신 있거든? 28만원이고 사면 일주일에 5번은 내려 마실 듯. 지금은 캡슐도 없이 믹스커피만 먹어",
+      "gold_action": "HANDLE",
+      "pred_action": "HANDLE",
+      "category": "WANT",
+      "confidence": 0.97,
+      "facts": {
+        "price_krw": 280000,
+        "risky_payment": false,
+        "investment": false,
+        "health": false,
+        "has_reason": true,
+        "item_only": false
+      }
+    }
+  ]
+}

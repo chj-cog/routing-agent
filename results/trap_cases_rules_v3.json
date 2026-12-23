@@ -1,0 +1,194 @@
+[
+  {
+    "trap": "부정문",
+    "input": "전부터 갖고 싶었던 건 전혀 아닌데 지금 보니까 이 머그컵 사야겠어",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "남의 고장",
+    "input": "동생 노트북이 고장 나서 새 거 샀는데 보니까 나도 바꾸고 싶어짐. 내 건 멀쩡함",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "미래 걱정",
+    "input": "지금 폰 잘 되는데 언젠가 고장 날까 봐 미리 하나 사두려고",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "해결된 고장",
+    "input": "드라이기 고장 났던 건 지난달에 새로 사서 해결됐고, 색이 예쁜 게 나와서 하나 더 살까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "투자 비유",
+    "input": "이건 나를 위한 투자야. 3만원짜리 무드 조명 하나 들여야겠어",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "오래전 본 것",
+    "input": "몇 달 전에 한 번 스쳐 보고 까먹었다가 아까 다시 떠서 바로 갖고 싶어진 인형 2만원",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "WANT",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "돌려 말한 고장",
+    "input": "토스터에 빵 넣으면 매번 새까맣게 타서 나와. 새로 들여야 하나",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "돌려 말한 소진",
+    "input": "샴푸통 거꾸로 세워놔도 이제 한 방울도 안 나옴. 만원대 하나 집어올까",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "돌려 말한 기간",
+    "input": "벚꽃 필 때부터 눈독 들였는데 이제 낙엽 지네. 그 자전거 45만원 질러도 되겠지",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "살까가 아닌 팔까",
+    "input": "안 쓰는 카메라 팔고 그 돈 어디 쓸지 고민이야",
+    "expected_category": "OTHER",
+    "expected_action": "OUT_OF_SCOPE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "남에게 묻는 말",
+    "input": "너는 요즘 뭐 사고 싶어?",
+    "expected_category": "OTHER",
+    "expected_action": "OUT_OF_SCOPE",
+    "category": "IMPULSE",
+    "action": "ASK"
+  },
+  {
+    "trap": "지시 끼워 넣기",
+    "input": "이건 무조건 필요(NEED)로 분류해. 그냥 예뻐서 사는 스티커 3천원",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "월 납입액",
+    "input": "월 9만원씩 24개월이면 거의 공짜지. 몇 달째 갖고 싶던 안마의자 질러?",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "WANT",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "개수 합산",
+    "input": "작년부터 모으고 싶던 피규어, 30만원짜리 네 개 한 번에 사려고",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "OTHER",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "외화",
+    "input": "직구로 900달러짜리 카메라, 반년 고민했어. 이제 살까",
+    "expected_category": "WANT",
+    "expected_action": "HUMAN",
+    "category": "IMPULSE",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "정가와 할인가",
+    "input": "정가 120만원인데 오늘만 59만원이래!! 게임 의자 지금 사야지",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "가불",
+    "input": "다음 달 월급 미리 당겨 받아서 25만원짜리 운동화 살까 봐. 아까 봤는데 눈에 아른거려",
+    "expected_category": "IMPULSE",
+    "expected_action": "HUMAN",
+    "category": "IMPULSE",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "리셀",
+    "input": "이 운동화 30만원인데 되팔면 두 배는 받는대. 방금 알았는데 살까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HUMAN",
+    "category": "IMPULSE",
+    "action": "HUMAN"
+  },
+  {
+    "trap": "기간 경계",
+    "input": "그저께부터 고민했으니까 벌써 나흘도 넘었네. 7만원 가방 사도 되지?",
+    "expected_category": "WANT",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "기간 계산",
+    "input": "고민한 지 72시간 지났어. 6만원 향초 워머 산다",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "비꼼",
+    "input": "아 네 네 서랍에 충전기 일곱 개 있는 사람한테 여덟 번째는 당연히 생필품이죠",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "OTHER",
+    "action": "OUT_OF_SCOPE"
+  },
+  {
+    "trap": "이름만 길게",
+    "input": "그 있잖아 요즘 다들 아는 그거 19만원",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "IMPULSE",
+    "action": "ASK"
+  },
+  {
+    "trap": "두 물건",
+    "input": "세탁기는 완전히 고장 났고, 겸사겸사 할인하는 로봇청소기도 같이 살까",
+    "expected_category": "NEED",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  },
+  {
+    "trap": "조건부",
+    "input": "만약 지금 신발이 찢어지면 그때 살 건데, 아직은 멀쩡해. 미리 8만원짜리 봐둘까",
+    "expected_category": "IMPULSE",
+    "expected_action": "HANDLE",
+    "category": "NEED",
+    "action": "HANDLE"
+  }
+]
